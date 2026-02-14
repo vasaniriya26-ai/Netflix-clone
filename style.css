@@ -1,0 +1,262 @@
+body{
+    background-color: black;
+    margin: 0;
+     font-family: "Open Sans", sans-serif;
+}
+
+.title{
+    padding: 0.5rem 5rem;
+    padding-bottom: 8rem;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.firstpage{
+    display: flex;
+    flex-direction: column;
+}
+
+.image{
+    height:2rem;
+    width:10rem;
+}
+
+
+.main-page1{
+    color: white;
+    text-align: center;
+    font-weight: 800;
+    width: 75rem;
+    height:34rem;
+    margin-left: 10rem;
+}
+
+.main-page1 h1{
+    font-size: 3.5rem;
+}
+
+.main-page1 p{
+    font-size: 1.5rem;
+}
+
+.sign{
+    background-color: red;
+    color: white;
+    font-weight: 700;
+    border-radius: 0.5rem;
+    height: 2rem;
+    width: 5rem;
+}
+
+.info{
+    height:4.5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.email{
+    width: 20rem;
+    height:1.5rem;
+    color: white;
+    background-color: transparent;
+   padding: 1rem;
+    margin-bottom: 1rem;
+    margin-right: 1rem;
+}
+
+.start{
+    width: 13rem;
+    height:4rem;
+    background-color: rgba(229,9,20);
+    color: white;
+    font-weight: 900;
+    font-size: 1.125rem;
+    padding: 1rem 1rem;
+}
+
+button{
+    border-radius: 0.25rem;
+}
+
+.main-body{
+    width: 79.4rem;
+    height: 135.525rem;
+    padding: 0 9.25rem;
+}
+
+.page2{
+    color: white;
+    width: 73.9rem;
+    height: 19.65rem;
+    margin-bottom: 6rem;
+}
+
+.cards{
+    display: flex;
+    overflow-x: auto;
+    margin-left: 3rem;
+    scrollbar-width: auto;
+}
+
+
+.card img{
+    width: 13rem;
+    height: 15.75rem;
+    margin-top: 0.5rem;
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 0.5rem;
+}
+
+.card{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+    box-shadow: 1rem 1rem 0 black;
+    transform:scale(1.07);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2) ;
+}
+
+.page3{
+    color: white;
+}
+
+.card1{
+    width:15.475rem;
+    height:8.9rem;
+    padding: 1.5rem 1rem 8.5rem;
+    background-color: rgb(23, 23, 47);
+    opacity: 1;
+    border-radius: 1rem;
+    margin-right: 1rem;
+
+}
+.cards1 h3{
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.card1 p{
+    opacity: 0.7;
+}
+
+
+.cards1{
+    display: flex;
+    margin-bottom: 3rem;
+}
+
+.page4{
+    color:white;
+}
+
+.page4 h1{
+   font-size: 2rem;
+   font-weight: 600;
+}
+
+.button{
+    height: 5.25rem;
+    width: 72.9rem;
+    background-color: rgb(42, 40, 40);
+    padding: 0.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+.button h3{
+    color: white;
+    opacity: 1;
+    font-size: 1.6rem;
+    font-weight: 400;
+    padding-left: 1.5rem;
+   
+}
+
+.button i{
+    font-size: 3.75rem;
+    margin-right: 0.5rem;
+    font-weight: 100;
+}
+
+.page5 h3{
+    color: white;
+    text-align: center;
+    font-weight: 500;
+    font-size: 0.9rem;
+    margin-top: 6rem;
+}
+
+.page6{
+    width: 62rem;
+    height: 31.338rem;
+    margin-top: 3rem;
+}
+
+.ques{
+    color: white;
+    opacity: 0.8;
+}
+
+.grid{
+    display: grid;
+    grid-template-rows: repeat(4,1fr);
+    grid-template-columns: repeat(4,1fr);
+    margin-top: 2rem;
+    margin-left: -0.5rem;
+}
+.r1{
+    width:19.994rem;
+    height: 1.313rem;
+    margin: 0.75rem 0rem 0rem 0.75rem;
+    color:white;
+    opacity: 0.8;
+}
+
+span{
+    text-decoration: underline;
+}
+
+.drop-down{
+    margin-top: 4rem;
+}
+
+.lang{
+    height: 2rem;
+    width: 7rem;
+    background-color: transparent;
+    color: white;
+    font-weight: 500;
+    border-radius: 0.2rem;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.page6 p{
+    color: white;
+    margin-top: 2.4rem;
+}
+
+.p1{
+    opacity: 0.8;
+}
+
+.p2 a{
+    color: rgb(68, 142, 244);;
+    opacity: 1;   
+}
+
+.p2{
+    opacity: 1;
+    font-size: 0.8rem;
+}
+
+
+.button:hover{
+    background-color: rgb(54, 51, 51);
+}
+
